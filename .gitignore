@@ -1,0 +1,22 @@
+# ---- 构建产物（可由 cmake 重新生成） ----
+build/
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+
+# ---- Python 缓存 ----
+__pycache__/
+*.pyc
+
+# ---- 芯片手册（约 40MB，不必进仓库） ----
+*.chm
+
+# ---- 编辑器 / 系统文件 ----
+.vs/
+*.log
+Thumbs.db
+desktop.ini
